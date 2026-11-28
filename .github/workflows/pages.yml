@@ -39,17 +39,18 @@ jobs:
         run: |
           test -s _site/index.html
           test -s _site/assets/css/style.css
+          test -s _site/LICENSE
           grep -Fq "href=\"${PAGES_BASE_PATH}/assets/css/style.css" _site/index.html
           grep -q 'class="section-index"' _site/index.html
-          grep -q 'href="#data-sources"' _site/index.html
           grep -q '\.site-header' _site/assets/css/style.css
           test ! -e _site/RESEARCH.html
           test ! -e _site/RESEARCH.md
-          test -s _site/LICENSE
-          grep -q 'id="data-sources"' _site/index.html
-          test ! -d _site/.agents
           test ! -e _site/pyproject.toml
           test ! -d _site/src
+
+          grep -q 'href="#data-sources"' _site/index.html
+          grep -q 'id="data-sources"' _site/index.html
+          test ! -d _site/.agents
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5.0.0
