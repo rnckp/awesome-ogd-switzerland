@@ -319,6 +319,7 @@ Non-government open geodata with Swiss coverage. OSM-derived and other global pr
 - [Geofabrik's OSM download server](https://download.geofabrik.de/europe/switzerland.html) — OpenStreetMap extracts for Switzerland in formats including shapefiles.
 - [Layercake](https://openstreetmap.us/our-work/layercake/) — Worldwide OSM-derived thematic layers from OpenStreetMap US in GeoParquet format.
 - [Overture Maps](https://overturemaps.org/) — Global community map project combining OSM-derived layers and other sources. Check each layer’s license and attribution requirements.
+- [Audiala Places](https://github.com/audiala/open-data) — Curated CC BY 4.0 dataset (GeoJSON & CSV, [Zenodo DOI](https://doi.org/10.5281/zenodo.24847659)) of 33,289 Wikidata-linked cultural and heritage POIs across 93 countries including Switzerland, with multilingual DE/FR/IT/EN names (11 languages total), published by [Audiala](https://audiala.com) (Morges, VD).
 
 ### Geodata tools and directories
 
